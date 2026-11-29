@@ -1,17 +1,3 @@
-/*=====================================================================
- * Materia:     Lenguajes de Interfaz
- * Unidad:      4
- * Proyecto:    Estacion de monitoreo (simulado con USB)
- * Alumno:      Gastelum Verduzco Fernando
- * Horario:     10:00 - 11:00
- * Docente:     Dr. Jose Luis Medina Jimenez
- * Institucion: Tecnologico Nacional de Mexico, Instituto Tecnologico de Culiacan
- *
- * Archivo:     funciones.c
- * Descripcion: Funciones en C que llama el programa en ensamblador
- *              (main.asm). Solo usan la API de Windows, porque el punto
- *              de entrada es el main de ensamblador.
- *=====================================================================*/
 
 #include <windows.h>
 
