@@ -1,17 +1,3 @@
-;=====================================================================
-; Materia:     Lenguajes de Interfaz
-; Unidad:      4
-; Proyecto:    Estacion de monitoreo (simulado con USB)
-; Alumno:      Gastelum Verduzco Fernando
-; Horario:     10:00 - 11:00
-; Docente:     Dr. Jose Luis Medina Jimenez
-; Institucion: Tecnologico Nacional de Mexico, Instituto Tecnologico de Culiacan
-;
-; Archivo:     main.asm  (programa principal, MASM x86 de 32 bits)
-; Descripcion: Detecta una memoria USB nueva, lee lecturas.csv, muestra
-;              las temperaturas en un renglon fijo y genera resultados.csv.
-;              Programacion hibrida: usa las funciones de funciones.c
-;=====================================================================
 
 INCLUDE Irvine32.inc
 
